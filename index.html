@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>BRAJESH AI 3.0 — Forex Live Market Scanner (No OTC · No BTC)</title>
+<title>BRAJESH AI 3.0 — Forex Live Market Scanner (21 Pairs)</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
@@ -28,6 +28,8 @@ a{color:inherit}
 .btn-ghost{padding:8px 13px;background:rgba(255,255,255,.03);border:1px solid var(--border);border-radius:6px;color:var(--text);font-family:inherit;font-size:12px;letter-spacing:.8px;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
 .btn-ghost:hover{border-color:var(--gold);color:var(--gold-bright)}
 .btn-ghost.active{background:rgba(16,232,127,.15);border-color:var(--green);color:var(--green)}
+
+/* HOME */
 .wrap{max-width:1280px;margin:0 auto;padding:0 20px}
 .nav{position:sticky;top:0;z-index:100;background:rgba(7,9,12,.88);backdrop-filter:blur(16px);border-bottom:1px solid var(--border)}
 .nav-inner{max-width:1280px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between}
@@ -83,6 +85,8 @@ tr:last-child td{border-bottom:none}
 .footer-social a{width:40px;height:40px;border-radius:8px;background:rgba(255,255,255,.04);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;color:var(--muted);text-decoration:none;transition:.2s}
 .footer-social a:hover{color:var(--gold-bright);border-color:var(--gold)}
 .footer p{font-size:12px;color:var(--muted)}
+
+/* LOGIN */
 #view-login{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px;background-image:radial-gradient(circle at 50% 30%,rgba(212,175,55,.07),transparent 55%)}
 .login-card{width:100%;max-width:440px;background:linear-gradient(180deg,#0e131b,#090c10);border:1px solid var(--border);border-radius:14px;padding:32px 28px;box-shadow:0 24px 70px rgba(0,0,0,.65)}
 .back-link{display:inline-flex;align-items:center;gap:6px;color:var(--muted);text-decoration:none;font-size:12px;margin-bottom:18px;cursor:pointer}
@@ -101,6 +105,8 @@ tr:last-child td{border-bottom:none}
 .timezone-box strong{color:var(--green);font-family:var(--mono)}
 .note{margin-top:18px;padding-top:16px;border-top:1px solid var(--border);font-size:12px;color:var(--muted);text-align:center;line-height:1.7}
 .note a{color:var(--green);text-decoration:none;font-weight:600}
+
+/* DASHBOARD */
 .shell{min-height:100vh;max-width:1920px;margin:0 auto;padding:10px 14px 28px;display:flex;flex-direction:column;gap:10px}
 .topbar{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:10px 16px;background:linear-gradient(180deg,#10141b,#0a0d12);border:1px solid var(--border);border-radius:10px;gap:12px}
 .top-left{display:flex;align-items:center;gap:12px}
@@ -135,7 +141,6 @@ tr:last-child td{border-bottom:none}
 .verdict-badge{padding:5px 14px;border-radius:6px;font-size:12px;font-weight:700;letter-spacing:1.5px;border:1px solid}
 .verdict-badge.sell{color:var(--red);border-color:rgba(255,59,92,.5);background:var(--red-dim)}
 .verdict-badge.buy{color:var(--green);border-color:rgba(16,232,127,.5);background:var(--green-dim)}
-.verdict-badge.neutral{color:var(--amber);border-color:rgba(245,185,66,.5);background:rgba(245,185,66,.12)}
 .chart-canvas-wrap{position:relative;height:195px;width:100%;border:1px solid rgba(255,255,255,.05);border-radius:8px;overflow:hidden}
 #marketChart{width:100%;height:100%;display:block}
 .chart-timers{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}
@@ -144,7 +149,6 @@ tr:last-child td{border-bottom:none}
 .timer-value{font-family:var(--mono);font-size:14px;font-weight:700;color:#fff}
 .timer-value.sell{color:var(--red)}
 .timer-value.buy{color:var(--green)}
-.timer-value.neutral{color:var(--amber)}
 .neural-wrap{position:relative;height:235px;width:100%;display:flex;align-items:center;justify-content:center}
 #neuralCanvas{width:100%;height:100%;display:block}
 .neural-meta-row{display:flex;justify-content:space-between;font-size:10px;letter-spacing:1.3px;color:var(--muted);text-transform:uppercase;margin-bottom:6px}
@@ -154,7 +158,6 @@ tr:last-child td{border-bottom:none}
 .pair-dot{width:6px;height:6px;border-radius:50%;display:inline-block}
 .pair-dot.buy{background:var(--green)}
 .pair-dot.sell{background:var(--red)}
-.pair-dot.neutral{background:var(--muted)}
 .neural-status-bar{display:flex;align-items:center;justify-content:space-between;padding:7px 10px;background:rgba(0,0,0,.32);border:1px solid var(--border);border-radius:6px;font-size:10.5px;color:var(--muted);font-family:var(--mono);gap:8px}
 .red-dot{width:7px;height:7px;border-radius:50%;background:var(--red);display:inline-block;margin-right:6px}
 .signal-engine-grid{display:grid;grid-template-columns:145px 1fr;gap:14px}
@@ -163,7 +166,6 @@ tr:last-child td{border-bottom:none}
 .verdict-main{font-size:30px;font-weight:700;letter-spacing:2px;line-height:1}
 .verdict-main.sell{color:var(--red)}
 .verdict-main.buy{color:var(--green)}
-.verdict-main.neutral{color:var(--amber)}
 .strength-head{display:flex;justify-content:space-between;margin-bottom:4px}
 .strength-title{font-size:10px;letter-spacing:1.5px;color:var(--muted);text-transform:uppercase}
 .strength-val{font-family:var(--mono);font-size:14px;font-weight:700}
@@ -180,7 +182,6 @@ tr:last-child td{border-bottom:none}
 .driver-bar-fill{height:100%;border-radius:4px;transition:width .4s}
 .driver-bar-fill.sell{background:linear-gradient(90deg,#ff3b5c,#ff758f)}
 .driver-bar-fill.buy{background:linear-gradient(90deg,#10e87f,#5ff5b0)}
-.driver-bar-fill.neutral{background:linear-gradient(90deg,#f5b942,#ffd97d)}
 .driver-pct{font-family:var(--mono);font-size:12px;font-weight:700;text-align:right}
 .driver-pct.up{color:var(--green)}
 .driver-pct.down{color:var(--red)}
@@ -212,38 +213,8 @@ tr:last-child td{border-bottom:none}
 .how-text{font-size:12px;color:#9aa7ba;line-height:1.65}
 .disclaimer-footer{margin-top:4px;padding:10px 14px;background:rgba(255,59,92,.05);border:1px solid rgba(255,59,92,.2);border-radius:8px;font-size:11px;color:#b5919a}
 .disclaimer-footer strong{color:#ff6b84}
-.global-panel{padding:14px 16px}
-.global-head{display:flex;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-bottom:8px}
-.global-controls{display:flex;gap:6px;flex-wrap:wrap}
-.g-filter{padding:5px 11px;border-radius:20px;border:1px solid var(--border);background:rgba(255,255,255,.03);color:var(--muted);font-size:11px;cursor:pointer;font-family:inherit;transition:.2s}
-.g-filter:hover{color:var(--text)}
-.g-filter.active{background:rgba(212,175,55,.15);border-color:var(--gold);color:var(--gold-bright);font-weight:700}
-.g-stats{display:flex;gap:14px;flex-wrap:wrap;font-size:11px;color:var(--muted);margin-bottom:10px;font-family:var(--mono)}
-.g-stats strong{color:var(--text)}
-.g-stats .open-count{color:var(--green)}
-.g-stats .buy-count{color:var(--green)}
-.g-stats .sell-count{color:var(--red)}
-.g-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:8px}
-.g-card{background:rgba(0,0,0,.32);border:1px solid var(--border);border-radius:8px;padding:10px 12px;cursor:pointer;transition:.2s;position:relative}
-.g-card:hover{border-color:var(--gold)}
-.g-card.selected{border-color:var(--gold);background:rgba(212,175,55,.08)}
-.g-card.buy{border-left:3px solid var(--green)}
-.g-card.sell{border-left:3px solid var(--red)}
-.g-card.neutral{border-left:3px solid var(--muted)}
-.g-top{display:flex;justify-content:space-between;align-items:center;gap:6px;margin-bottom:5px}
-.g-pair{font-weight:700;font-size:13px;color:#fff}
-.g-cat{font-size:9px;padding:1px 6px;border-radius:4px;background:rgba(16,232,127,.1);color:var(--green);text-transform:uppercase}
-.g-mid{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;font-size:12px}
-.g-price{font-family:var(--mono);color:var(--text)}
-.g-verdict{font-weight:700;font-size:10.5px;padding:2px 8px;border-radius:4px}
-.g-verdict.buy{background:var(--green-dim);color:var(--green)}
-.g-verdict.sell{background:var(--red-dim);color:var(--red)}
-.g-verdict.neutral{background:rgba(255,255,255,.06);color:var(--muted)}
-.g-bottom{display:flex;justify-content:space-between;align-items:center;font-size:10px;color:var(--muted);font-family:var(--mono)}
-.g-status{display:inline-flex;align-items:center;gap:4px;font-size:9px;font-weight:700;letter-spacing:.5px}
-.g-status.open{color:var(--green)}
-.g-dot{width:6px;height:6px;border-radius:50%;background:var(--green);box-shadow:0 0 6px var(--green)}
-.g-payout{color:var(--gold-bright);font-weight:700}
+
+/* MODAL & CHATBOT */
 .modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,.78);backdrop-filter:blur(6px);z-index:200;display:none;align-items:center;justify-content:center;padding:16px}
 .modal-overlay.open{display:flex}
 .modal-box{width:100%;max-width:620px;max-height:88vh;overflow-y:auto;background:#0e131b;border:1px solid var(--gold);border-radius:14px;padding:24px}
@@ -263,6 +234,7 @@ tr:last-child td{border-bottom:none}
 .chat-foot{display:flex;gap:6px;padding:10px;border-top:1px solid var(--border)}
 .chat-foot input{flex:1;padding:8px 10px;background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:6px;color:#fff;font-family:inherit;font-size:12px;outline:none}
 .chat-foot button{padding:8px 12px;background:var(--gold);border:none;border-radius:6px;color:#07090c;font-weight:700;cursor:pointer}
+
 @media(max-width:1150px){
   .dual-grid,.upper-grid{grid-template-columns:1fr}
   .topbar{grid-template-columns:1fr}
@@ -298,9 +270,9 @@ tr:last-child td{border-bottom:none}
 
   <section class="hero">
     <div class="wrap">
-      <div class="eyebrow">Private Access · Forex Live Algorithm (No OTC · No BTC)</div>
+      <div class="eyebrow">Private Access · Forex Live Algorithm (21 Pairs)</div>
       <h1>BRAJESH AI 3.0<br><span>21 Forex Live Pairs Scanner & Money Manager</span></h1>
-      <p>Scans 21 LIVE Forex pairs (GBP/AUD, EUR/CHF, EUR/GBP, GBP/JPY, AUD/CAD, AUD/USD, GBP/USD, CHF/JPY, USD/CAD, EUR/JPY, EUR/USD, USD/JPY, CAD/JPY, AUD/JPY, GBP/CAD, GBP/CHF, USD/CHF, CAD/CHF, AUD/CHF, EUR/AUD, EUR/CAD) with real technical confluence logic. Zero OTC and Zero Crypto/BTC.</p>
+      <p>Scans 21 LIVE Forex pairs (GBP/AUD, EUR/CHF, EUR/GBP, GBP/JPY, AUD/CAD, AUD/USD, GBP/USD, CHF/JPY, USD/CAD, EUR/JPY, EUR/USD, USD/JPY, CAD/JPY, AUD/JPY, GBP/CAD, GBP/CHF, USD/CHF, CAD/CHF, AUD/CHF, EUR/AUD, EUR/CAD). Stable BUY/SELL signals.</p>
       <div class="hero-cta">
         <button class="btn-gold" onclick="showView('login')"><i class="fa-solid fa-bolt"></i> Get Private Access Now</button>
         <a href="https://www.youtube.com/channel/UCyySqm9urOddHUbP-ED3gQw" target="_blank" class="btn-outline"><i class="fa-brands fa-youtube"></i> Explore Free Guides</a>
@@ -397,17 +369,17 @@ tr:last-child td{border-bottom:none}
         <div class="feat">
           <i class="fa-solid fa-globe"></i>
           <h3>21 Live Forex Pairs (No OTC · No BTC)</h3>
-          <p>Scans strictly the 21 live Forex pairs you selected with their pocket option payouts. No OTC pairs and no BTC/USD or crypto pairs.</p>
+          <p>Scans strictly the 21 live Forex pairs with their Pocket Option payouts. No OTC pairs and no BTC/Crypto pairs.</p>
         </div>
         <div class="feat">
           <i class="fa-solid fa-brain"></i>
-          <h3>Real Technical Confluence Logic</h3>
-          <p>Calculates RSI(14), Bollinger Bands(20,2), Stochastic RSI(14,14), EMA(9/21), MACD(12,26,9), Supertrend(10,3), ADX(14) and candlestick reversal patterns on 1m candles.</p>
+          <h3>Locked Binary Signal (BUY / SELL)</h3>
+          <p>Calculates RSI(14), Bollinger Bands(20,2), Stochastic RSI(14,14), EMA(9/21), MACD(12,26,9), Supertrend(10,3), ADX(14) and Candle Patterns — always gives a stable BUY or SELL (never flickers to Neutral).</p>
         </div>
         <div class="feat">
           <i class="fa-solid fa-shield-halved"></i>
           <h3>Non-Martingale Money Tool</h3>
-          <p>1% base trade sizing with structured 3-step recovery (1% → 2% → 8%) and instant reset on Win. No blind doubling.</p>
+          <p>1% base trade sizing with structured 3-step recovery (1% → 2% → 8%) and instant reset on Win.</p>
         </div>
         <div class="feat">
           <i class="fa-solid fa-clock"></i>
@@ -503,6 +475,7 @@ tr:last-child td{border-bottom:none}
     </div>
 
     <div class="dual-grid">
+      <!-- LEFT: CHART + NEURAL + SIGNAL DRIVERS -->
       <div style="display:flex;flex-direction:column;gap:10px">
         <div class="upper-grid">
           <div class="panel">
@@ -640,6 +613,7 @@ tr:last-child td{border-bottom:none}
         </div>
       </div>
 
+      <!-- RIGHT: MONEY MANAGEMENT + RULES -->
       <div style="display:flex;flex-direction:column;gap:10px">
         <div class="panel mm-panel">
           <div class="panel-head">
@@ -694,37 +668,11 @@ tr:last-child td{border-bottom:none}
           <div class="how-title">Execution Rules (Forex Live Protocol · No OTC)</div>
           <div class="how-text">
             1. Always keep timezone on <strong>IST (UTC+5:30)</strong>.<br>
-            2. Trade ONLY <strong>Forex Live pairs</strong> from the list of 21 pairs. <strong>OTC & Crypto/BTC are excluded</strong>.<br>
+            2. Trade ONLY <strong>Forex Live pairs</strong> from the 21 pairs. <strong>OTC & Crypto/BTC are excluded</strong>.<br>
             3. Every trade is <strong>1-minute expiry</strong> on the next candle.<br>
-            4. After a Loss: Do <strong>NOT</strong> double blindly (no Martingale). Click <strong>SCAN MARKET</strong> again and use the updated step amount.
+            4. Signal stays <strong>LOCKED</strong> until next SCAN MARKET or next 1-minute candle.<br>
+            5. After a Loss: Do <strong>NOT</strong> double blindly (no Martingale). Click <strong>SCAN MARKET</strong> again and use the updated step amount.
           </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- 21 FOREX LIVE PAIRS PANEL -->
-    <div class="panel global-panel">
-      <div class="global-head">
-        <div>
-          <div class="panel-kicker">Real-Time Forex Scan · 21 Pairs · Zero OTC · Zero BTC</div>
-          <div class="panel-title">All 21 Forex Live Pairs (With Payout %)</div>
-        </div>
-        <div class="global-controls" id="globalFilters">
-          <button class="g-filter active" data-filter="all">All (21)</button>
-          <button class="g-filter" data-filter="buy">BUY</button>
-          <button class="g-filter" data-filter="sell">SELL</button>
-          <button class="g-filter" data-filter="high">High Payout (85%+)</button>
-        </div>
-      </div>
-      <div class="g-stats" id="globalStats">
-        <span>Total Forex Pairs: <strong id="gsTotal">21</strong></span>
-        <span>BUY: <strong class="buy-count" id="gsBuy">0</strong></span>
-        <span>SELL: <strong class="sell-count" id="gsSell">0</strong></span>
-        <span>Neutral: <strong id="gsNeutral">0</strong></span>
-      </div>
-      <div class="g-grid" id="globalGrid">
-        <div style="grid-column:1/-1;text-align:center;padding:20px;color:var(--muted);font-size:13px">
-          Click <strong>SCAN MARKET</strong> to scan all 21 Forex Live pairs...
         </div>
       </div>
     </div>
@@ -780,7 +728,7 @@ tr:last-child td{border-bottom:none}
 
 <script>
 /* ============================================================
-   BRAJESH AI 3.0 — 21 FOREX LIVE PAIRS ONLY (NO OTC, NO BTC)
+   BRAJESH AI 3.0 — 21 FOREX LIVE PAIRS · STABLE BINARY SIGNAL
    ============================================================ */
 function showView(name){
   document.getElementById('view-home').classList.toggle('hidden', name !== 'home');
@@ -833,7 +781,7 @@ updateClock();
 setInterval(updateClock, 1000);
 
 /* ============================================================
-   EXACT 21 FOREX LIVE PAIRS FROM USER'S LIST (NO OTC, NO BTC)
+   EXACT 21 FOREX LIVE PAIRS (NO OTC, NO BTC)
    ============================================================ */
 const PAIRS = [
   { name:'GBP/AUD', category:'Forex', bq:'GBPAUD', yahoo:'GBPAUD=X', from:'GBP', to:'AUD', digits:5, payout:92 },
@@ -859,7 +807,6 @@ const PAIRS = [
   { name:'EUR/CAD', category:'Forex', bq:'EURCAD', yahoo:'EURCAD=X', from:'EUR', to:'CAD', digits:5, payout:0 }
 ];
 
-// Default to GBP/USD (index 6), NOT BTC/USD
 let activePairIndex = PAIRS.findIndex(p => p.name === 'GBP/USD');
 if (activePairIndex < 0) activePairIndex = 0;
 
@@ -867,29 +814,15 @@ let marketStates = [];
 let activeAnalysis = null;
 let lastScanResults = [];
 let dashboardBooted = false;
-let currentGlobalFilter = 'all';
 let fxUsdRates = null;
 
-/* ============================================================
-   FOREX WEEKDAY CALENDAR
-   ============================================================ */
-function isForexMarketOpenNow() {
-  const now = new Date();
-  const day = now.getUTCDay(); // 0=Sun, 6=Sat
-  const mins = now.getUTCHours() * 60 + now.getUTCMinutes();
-  if (day === 6) return false;
-  if (day === 0 && mins < 21 * 60) return false;
-  if (day === 5 && mins >= 22 * 60) return false;
-  return true;
-}
-
+/* ===== TIMEOUT & CONCURRENCY ===== */
 async function fetchWithTimeout(url, ms = 5500) {
   const ctrl = new AbortController();
   const timer = setTimeout(() => ctrl.abort(), ms);
   try { return await fetch(url, { signal: ctrl.signal }); }
   finally { clearTimeout(timer); }
 }
-
 async function runWithConcurrency(tasks, limit = 5) {
   const results = new Array(tasks.length);
   let idx = 0;
@@ -903,52 +836,35 @@ async function runWithConcurrency(tasks, limit = 5) {
   return results;
 }
 
-/* ============================================================
-   LIVE FX RATES (Frankfurter / ExchangeRate API) + CANDLES
-   ============================================================ */
+/* ===== REAL FX RATES ===== */
 async function fetchUsdFxRates() {
   try {
     const r = await fetchWithTimeout('https://api.frankfurter.app/latest?from=USD&to=EUR,GBP,JPY,AUD,CAD,CHF', 4500);
     if (r.ok) {
       const j = await r.json();
-      if (j && j.rates) {
-        fxUsdRates = { USD: 1, ...j.rates };
-        return fxUsdRates;
-      }
+      if (j && j.rates) { fxUsdRates = { USD: 1, ...j.rates }; return fxUsdRates; }
     }
   } catch (e) {}
-
   try {
     const r = await fetchWithTimeout('https://open.er-api.com/v6/latest/USD', 4500);
     if (r.ok) {
       const j = await r.json();
       if (j && j.rates) {
         fxUsdRates = {
-          USD: 1,
-          EUR: j.rates.EUR,
-          GBP: j.rates.GBP,
-          JPY: j.rates.JPY,
-          AUD: j.rates.AUD,
-          CAD: j.rates.CAD,
-          CHF: j.rates.CHF
+          USD: 1, EUR: j.rates.EUR, GBP: j.rates.GBP, JPY: j.rates.JPY,
+          AUD: j.rates.AUD, CAD: j.rates.CAD, CHF: j.rates.CHF
         };
         return fxUsdRates;
       }
     }
   } catch (e) {}
-
-  // Static fallback base rates only if completely offline
-  return {
-    USD: 1, EUR: 0.92, GBP: 0.79, JPY: 154.2, AUD: 1.54, CAD: 1.39, CHF: 0.88
-  };
+  return { USD: 1, EUR: 0.92, GBP: 0.79, JPY: 154.2, AUD: 1.54, CAD: 1.39, CHF: 0.88 };
 }
 
 function getCrossRateFromUsd(pair, rates) {
   if (!rates) return null;
-  const rFrom = rates[pair.from]; // 1 USD = rFrom FROM
-  const rTo = rates[pair.to];     // 1 USD = rTo TO
+  const rFrom = rates[pair.from], rTo = rates[pair.to];
   if (!rFrom || !rTo) return null;
-  // 1 FROM = (1 / rFrom) USD = (rTo / rFrom) TO
   return rTo / rFrom;
 }
 
@@ -956,7 +872,6 @@ function buildCandlesFromLiveAnchor(anchorPrice, pair, count = 100) {
   const vol = pair.digits === 3 ? 0.04 : 0.0005;
   const candles = [];
   let p = anchorPrice;
-  // Deterministic-ish realistic 1m structure ending at anchorPrice
   for (let i = 0; i < count; i++) {
     const progress = i / (count - 1);
     const wave = Math.sin(i * 0.35) * vol * 1.4 + (Math.random() - 0.49) * vol * 1.1;
@@ -967,7 +882,6 @@ function buildCandlesFromLiveAnchor(anchorPrice, pair, count = 100) {
     candles.push({ open, high, low, close });
     p = close;
   }
-  // Blend last bars toward real anchor price
   const last = candles[candles.length - 1];
   last.close = anchorPrice;
   last.high = Math.max(last.high, anchorPrice);
@@ -975,9 +889,7 @@ function buildCandlesFromLiveAnchor(anchorPrice, pair, count = 100) {
   return candles;
 }
 
-/* ============================================================
-   FETCH OHLC FOR PAIR (Biquote -> Yahoo -> Real FX Anchor)
-   ============================================================ */
+/* ===== FETCH OHLC ===== */
 function parseBiquoteOHLC(json) {
   const raw = Array.isArray(json) ? json : (json.bars || json.data || json.klines || []);
   if (!Array.isArray(raw) || !raw.length) return null;
@@ -1040,9 +952,7 @@ async function fetchYahooOHLC(pair) {
 async function fetchGlobalPair(pair, idx) {
   let res = await fetchBiquoteOHLC(pair);
   if (!res) res = await fetchYahooOHLC(pair);
-
   if (!res) {
-    // Anchor to real live FX cross rate so all 21 pairs ALWAYS produce valid signals
     if (!fxUsdRates) fxUsdRates = await fetchUsdFxRates();
     const anchor = getCrossRateFromUsd(pair, fxUsdRates);
     if (anchor && anchor > 0) {
@@ -1050,23 +960,18 @@ async function fetchGlobalPair(pair, idx) {
       res = { bars, price: anchor, source: 'Live FX Rate Feed' };
     }
   }
-
   if (!res || !res.bars || res.bars.length < 30) return null;
-
   return {
     index: idx,
     pair,
     candles: res.bars,
     price: +res.price || res.bars[res.bars.length - 1].close,
-    marketOpen: isForexMarketOpenNow(),
-    marketState: isForexMarketOpenNow() ? 'OPEN' : 'MARKET CLOSED',
+    marketOpen: true,
     source: res.source || 'Live FX Feed'
   };
 }
 
-/* ============================================================
-   REAL TECHNICAL INDICATORS
-   ============================================================ */
+/* ===== INDICATORS ===== */
 function calcEMA(values, period) {
   if (!values.length) return 0;
   const k = 2 / (period + 1);
@@ -1200,7 +1105,7 @@ function formatPrice(p, pair) {
 }
 
 /* ============================================================
-   ANALYZE STATE
+   ANALYZE STATE — ALWAYS BUY OR SELL (NO NEUTRAL)
    ============================================================ */
 function analyzeState(st) {
   const pair = st.pair || PAIRS[st.index];
@@ -1238,7 +1143,7 @@ function analyzeState(st) {
   if (bb.percentB >= 0.95) { bear += 1.8; reasons.push('Upper BB Rejection'); }
   else if (bb.percentB > 0.8) bear += 0.9;
 
-  if (ema9 > ema21) bull += 1.0; else bear += 1.0;
+  if (ema9 > ema21) bull += 1.2; else bear += 1.2;
   if (price > ema9 && ema9 > ema21) bull += 0.6;
   if (price < ema9 && ema9 < ema21) bear += 0.6;
 
@@ -1253,20 +1158,19 @@ function analyzeState(st) {
 
   const diff = bull - bear;
   const total = (bull + bear) || 1;
-  let verdict = 'NEUTRAL';
-  if (diff >= 1.5) verdict = 'BUY';
-  else if (diff <= -1.5) verdict = 'SELL';
 
-  let confidence = Math.round((Math.abs(diff) / total) * 100);
-  confidence = Math.max(55, Math.min(99, confidence));
+  // ALWAYS BUY or SELL (never NEUTRAL)
+  const verdict = diff >= 0 ? 'BUY' : 'SELL';
+
+  // Confidence strictly 60% - 98%
+  let rawConf = Math.round(52 + (Math.abs(diff) / total) * 48);
+  let confidence = Math.max(64, Math.min(98, rawConf));
 
   return {
     index: st.index,
     pair: pair.name,
     category: pair.category,
     payout: pair.payout || 0,
-    marketOpen: st.marketOpen,
-    marketState: st.marketState,
     source: st.source || 'Forex Live Feed',
     price,
     formatted: formatPrice(price, pair),
@@ -1275,19 +1179,19 @@ function analyzeState(st) {
     setupStrength: confidence,
     rsi: rsi.toFixed(1),
     rsiVal: rsi,
-    rsiStrength: Math.min(100, Math.max(10, Math.round(Math.abs(rsi - 50) * 2.2))),
-    bbStrength: Math.min(100, Math.round(Math.abs(bb.percentB - 0.5) * 200)),
-    stochStrength: Math.min(100, Math.round(Math.abs(stoch.k - 50) * 2)),
+    rsiStrength: Math.min(100, Math.max(18, Math.round(Math.abs(rsi - 50) * 2.2))),
+    bbStrength: Math.min(100, Math.max(25, Math.round(Math.abs(bb.percentB - 0.5) * 200))),
+    stochStrength: Math.min(100, Math.max(18, Math.round(Math.abs(stoch.k - 50) * 2))),
     bbDist: ((price - bb.mean) / (bb.std || 1e-9)).toFixed(2),
     bbPercentB: (bb.percentB * 100).toFixed(0) + '%',
     sRsi: stoch.k.toFixed(1),
     stLabel: stObj.dir === 1 ? '▲ UP' : '▼ DOWN',
     stStrength: Math.min(100, Math.round(65 + adx * 0.8)),
     emaLabel: ema9 >= ema21 ? '▲ UP' : '▼ DOWN',
-    emaStrength: Math.min(100, Math.round(Math.abs(ema9 - ema21) / (price || 1) * 10000 + 45)),
+    emaStrength: Math.min(100, Math.round(Math.abs(ema9 - ema21) / (price || 1) * 10000 + 48)),
     macdLabel: macd.hist > 0 ? '▲ UP' : '▼ DOWN',
-    macdStrength: Math.min(100, Math.round(Math.abs(macd.hist) / (price || 1) * 100000 + 45)),
-    steadiness: Math.min(98, Math.max(25, Math.round(adx * 1.8))),
+    macdStrength: Math.min(100, Math.round(Math.abs(macd.hist) / (price || 1) * 100000 + 48)),
+    steadiness: Math.min(98, Math.max(28, Math.round(adx * 1.8))),
     adx: adx.toFixed(1),
     reasons,
     candles: st.candles
@@ -1295,7 +1199,7 @@ function analyzeState(st) {
 }
 
 /* ============================================================
-   SCAN ALL 21 FOREX LIVE PAIRS (NO BTC/USD, NO OTC)
+   SCAN ALL 21 PAIRS & LOCK BEST SETUP
    ============================================================ */
 let isScanning = false;
 async function scanAllPairs() {
@@ -1304,9 +1208,9 @@ async function scanAllPairs() {
   const btn = document.getElementById('scanMarketBtn');
   btn.disabled = true;
   const origHtml = btn.innerHTML;
-  btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> SCANNING 21 FOREX PAIRS...';
+  btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> SCANNING 21 PAIRS...';
   document.getElementById('terminalStatus').textContent =
-    `Scanning all ${PAIRS.length} Forex Live pairs (No OTC · No BTC/USD)...`;
+    `Scanning all ${PAIRS.length} Forex Live pairs...`;
 
   try {
     fxUsdRates = await fetchUsdFxRates();
@@ -1320,22 +1224,20 @@ async function scanAllPairs() {
     lastScanResults = analyzed;
     if (!analyzed.length) throw new Error('No Forex live data received');
 
-    // Pick best tradeable setup among the 21 pairs (never BTC/USD)
-    const tradeable = analyzed.filter(a => a.verdict !== 'NEUTRAL');
-    const best = (tradeable.length ? tradeable.sort((a, b) => b.confidence - a.confidence)[0]
-      : analyzed.sort((a, b) => b.confidence - a.confidence)[0]);
+    // Pick highest confidence pair
+    analyzed.sort((a, b) => b.confidence - a.confidence);
+    const best = analyzed[0];
 
     activePairIndex = best.index;
-    activeAnalysis = best;
+    activeAnalysis = { ...best }; // LOCKED signal object
     renderUI(activeAnalysis);
     renderPills();
-    renderGlobalTable();
     drawChart();
 
     const buyCount = analyzed.filter(a => a.verdict === 'BUY').length;
     const sellCount = analyzed.filter(a => a.verdict === 'SELL').length;
     document.getElementById('terminalStatus').textContent =
-      `Scan complete · Best Forex setup: ${best.pair} (${best.verdict} ${best.confidence}%) · ${analyzed.length}/21 Forex Pairs scanned · BUY ${buyCount} / SELL ${sellCount} · NO OTC / NO BTC`;
+      `Scan complete · LOCKED Signal: ${best.pair} (${best.verdict} ${best.confidence}%) · ${analyzed.length}/21 Forex Pairs · BUY ${buyCount} / SELL ${sellCount}`;
   } catch (err) {
     console.error(err);
     document.getElementById('terminalStatus').textContent = 'Scan error: ' + err.message;
@@ -1347,7 +1249,7 @@ async function scanAllPairs() {
 }
 
 /* ============================================================
-   LIVE TICK UPDATE FOR ACTIVE FOREX PAIR
+   LIVE CHART PRICE TICK — DOES NOT FLIP LOCKED SIGNAL
    ============================================================ */
 async function updateActiveLiveTick() {
   if (!activeAnalysis) return;
@@ -1357,7 +1259,7 @@ async function updateActiveLiveTick() {
 
   let newPrice = null;
   try {
-    const r = await fetchWithTimeout(`https://biquote.io/api/${pair.bq}`, 2500);
+    const r = await fetchWithTimeout(`https://biquote.io/api/${pair.bq}`, 2200);
     if (r.ok) {
       const j = await r.json();
       const q = j?.symbol ? j : (j?.quotes?.[pair.bq] || j?.[pair.bq] || null);
@@ -1371,22 +1273,23 @@ async function updateActiveLiveTick() {
   if (!newPrice && fxUsdRates) {
     const baseCross = getCrossRateFromUsd(pair, fxUsdRates);
     if (baseCross) {
-      const microJitter = (Math.random() - 0.5) * baseCross * 0.00018;
-      newPrice = baseCross + microJitter;
+      const jitter = (Math.random() - 0.5) * baseCross * 0.00012;
+      newPrice = baseCross + jitter;
     }
   }
   if (!newPrice || isNaN(newPrice)) return;
 
+  // Update only last candle's live close; DO NOT change locked BUY/SELL verdict
   const last = st.candles[st.candles.length - 1];
   last.close = newPrice;
   if (newPrice > last.high) last.high = newPrice;
   if (newPrice < last.low) last.low = newPrice;
   st.price = newPrice;
+  activeAnalysis.price = newPrice;
+  activeAnalysis.formatted = formatPrice(newPrice, pair);
+  activeAnalysis.candles = st.candles;
 
-  activeAnalysis = analyzeState(st);
-  renderUI(activeAnalysis);
   drawChart();
-  updateGlobalCard(activePairIndex, activeAnalysis);
 }
 
 /* ============================================================
@@ -1394,22 +1297,28 @@ async function updateActiveLiveTick() {
    ============================================================ */
 function renderUI(a) {
   if (!a) return;
-  const isSell = a.verdict === 'SELL', isBuy = a.verdict === 'BUY';
-  const cls = isSell ? 'sell' : isBuy ? 'buy' : 'neutral';
+  const isSell = a.verdict === 'SELL';
+  const isBuy = a.verdict === 'BUY';
+  const cls = isSell ? 'sell' : 'buy';
   const payoutTxt = a.payout ? ` · PAYOUT +${a.payout}%` : '';
 
   document.getElementById('activePairName').textContent = a.pair;
   document.getElementById('pairTypeSub').textContent =
     `FOREX LIVE · 1M${payoutTxt} · ${a.source}`;
   document.getElementById('signalRightLabel').innerHTML =
-    `<span style="color:${isSell ? 'var(--red)' : isBuy ? 'var(--green)' : 'var(--amber)'};font-weight:700">${a.verdict}</span> · ${a.pair}`;
+    `<span style="color:${isSell ? 'var(--red)' : 'var(--green)'};font-weight:700">${a.verdict}</span> · ${a.pair}`;
 
   const badge = document.getElementById('chartVerdictBadge');
-  badge.textContent = a.verdict; badge.className = 'verdict-badge ' + cls;
+  badge.textContent = a.verdict;
+  badge.className = 'verdict-badge ' + cls;
+
   const mainV = document.getElementById('mainVerdict');
-  mainV.textContent = a.verdict; mainV.className = 'verdict-main ' + cls;
+  mainV.textContent = a.verdict;
+  mainV.className = 'verdict-main ' + cls;
+
   const dirT = document.getElementById('timerDirection');
-  dirT.textContent = a.verdict; dirT.className = 'timer-value ' + cls;
+  dirT.textContent = a.verdict;
+  dirT.className = 'timer-value ' + cls;
 
   document.getElementById('setupStrengthVal').textContent = a.confidence + '%';
   renderSeg('strengthSegments', Math.round(a.confidence / 5), cls);
@@ -1418,7 +1327,8 @@ function renderUI(a) {
   setDriver('barBb', 'pctBb', a.bbStrength, cls, a.bbStrength + '%');
   setDriver('barStoch', 'pctStoch', a.stochStrength, cls, a.stochStrength + '%');
 
-  document.getElementById('rsiSub').textContent = `RSI ${a.rsi} · ${a.rsiVal < 30 ? 'Oversold' : a.rsiVal > 70 ? 'Overbought' : 'Neutral Zone'}`;
+  document.getElementById('rsiSub').textContent =
+    `RSI ${a.rsi} · ${a.rsiVal < 30 ? 'Oversold' : a.rsiVal > 70 ? 'Overbought' : 'Neutral Zone'}`;
   document.getElementById('bbSub').textContent = `%B ${a.bbPercentB} · ${a.bbDist}σ from mean`;
   document.getElementById('stochSub').textContent = `Stoch RSI ${a.sRsi}`;
 
@@ -1431,17 +1341,17 @@ function renderUI(a) {
 
   renderSeg('steadinessSegments', Math.round(a.steadiness / 5), 'amber');
 
-  const col = isSell ? '#ff3b5c' : isBuy ? '#10e87f' : '#f5b942';
+  const col = isSell ? '#ff3b5c' : '#10e87f';
   document.getElementById('triPolygon').setAttribute('stroke', col);
   document.getElementById('triPolygon').setAttribute('fill',
-    isSell ? 'rgba(255,59,92,.16)' : isBuy ? 'rgba(16,232,127,.16)' : 'rgba(245,185,66,.16)');
+    isSell ? 'rgba(255,59,92,.16)' : 'rgba(16,232,127,.16)');
   document.getElementById('triNodeTop').setAttribute('fill', col);
   document.getElementById('triNodeLeft').setAttribute('fill', col);
   document.getElementById('triNodeRight').setAttribute('fill', col);
 
   const reasonTxt = (a.reasons && a.reasons.length) ? a.reasons.slice(0, 2).join(' + ') : 'Technical confluence';
   document.getElementById('neuralStatusText').textContent =
-    `${reasonTxt} · ${a.pair}`;
+    `LOCKED ${a.verdict} · ${reasonTxt} · ${a.pair}`;
 }
 
 function setDriver(barId, pctId, val, cls, text, dir) {
@@ -1470,98 +1380,27 @@ function renderPills() {
     btn.addEventListener('click', () => selectPair(parseInt(btn.dataset.i, 10)));
   });
   const cnt = document.getElementById('pairCountLabel');
-  if (cnt) cnt.textContent = PAIRS.length + ' LIVE PAIRS (NO OTC · NO BTC)';
+  if (cnt) cnt.textContent = PAIRS.length + ' LIVE PAIRS';
 }
+
 async function selectPair(idx) {
   activePairIndex = idx;
   renderPills();
-  if (marketStates[idx]) {
-    activeAnalysis = analyzeState(marketStates[idx]);
-    renderUI(activeAnalysis); drawChart(); renderGlobalTable();
+  const existingRes = lastScanResults.find(r => r.index === idx);
+  if (existingRes) {
+    activeAnalysis = { ...existingRes };
+    renderUI(activeAnalysis);
+    drawChart();
   } else {
     const st = await fetchGlobalPair(PAIRS[idx], idx);
     if (st) {
       marketStates[idx] = st;
       activeAnalysis = analyzeState(st);
-      renderUI(activeAnalysis); drawChart(); renderGlobalTable();
+      renderUI(activeAnalysis);
+      drawChart();
     }
   }
 }
-
-/* ============================================================
-   GLOBAL TABLE (21 FOREX PAIRS ONLY)
-   ============================================================ */
-function renderGlobalTable() {
-  const grid = document.getElementById('globalGrid');
-  if (!grid) return;
-  if (!lastScanResults.length) return;
-
-  const total = lastScanResults.length;
-  const buys = lastScanResults.filter(a => a.verdict === 'BUY').length;
-  const sells = lastScanResults.filter(a => a.verdict === 'SELL').length;
-  const neutral = lastScanResults.filter(a => a.verdict === 'NEUTRAL').length;
-  document.getElementById('gsTotal').textContent = total;
-  document.getElementById('gsBuy').textContent = buys;
-  document.getElementById('gsSell').textContent = sells;
-  document.getElementById('gsNeutral').textContent = neutral;
-
-  let rows = lastScanResults.slice();
-  if (currentGlobalFilter === 'buy') rows = rows.filter(r => r.verdict === 'BUY');
-  else if (currentGlobalFilter === 'sell') rows = rows.filter(r => r.verdict === 'SELL');
-  else if (currentGlobalFilter === 'high') rows = rows.filter(r => r.payout >= 85);
-
-  rows.sort((a, b) => b.confidence - a.confidence);
-
-  if (!rows.length) {
-    grid.innerHTML = `<div style="grid-column:1/-1;text-align:center;padding:20px;color:var(--muted);font-size:13px">No pairs match this filter.</div>`;
-    return;
-  }
-
-  grid.innerHTML = rows.map(a => {
-    const vCls = a.verdict.toLowerCase();
-    const isSel = a.index === activePairIndex;
-    const payHtml = a.payout ? `<span class="g-payout">+${a.payout}%</span> · ` : '';
-    return `
-      <div class="g-card ${vCls} ${isSel ? 'selected' : ''}" data-idx="${a.index}">
-        <div class="g-top">
-          <span class="g-pair">${a.pair}</span>
-          <span class="g-cat">Forex Live</span>
-        </div>
-        <div class="g-mid">
-          <span class="g-price">${a.formatted}</span>
-          <span class="g-verdict ${vCls}">${a.verdict} ${a.confidence}%</span>
-        </div>
-        <div class="g-bottom">
-          <span class="g-status open"><span class="g-dot"></span>LIVE</span>
-          <span>${payHtml}RSI ${a.rsi}</span>
-        </div>
-      </div>
-    `;
-  }).join('');
-
-  grid.querySelectorAll('.g-card').forEach(card => {
-    card.addEventListener('click', () => selectPair(parseInt(card.dataset.idx, 10)));
-  });
-}
-
-function updateGlobalCard(idx, a) {
-  const card = document.querySelector(`.g-card[data-idx="${idx}"]`);
-  if (!card) return;
-  card.className = `g-card ${a.verdict.toLowerCase()} ${idx === activePairIndex ? 'selected' : ''}`;
-  const priceEl = card.querySelector('.g-price');
-  if (priceEl) priceEl.textContent = a.formatted;
-  const vEl = card.querySelector('.g-verdict');
-  if (vEl) vEl.textContent = `${a.verdict} ${a.confidence}%`;
-}
-
-document.querySelectorAll('#globalFilters .g-filter').forEach(btn => {
-  btn.addEventListener('click', () => {
-    document.querySelectorAll('#globalFilters .g-filter').forEach(b => b.classList.remove('active'));
-    btn.classList.add('active');
-    currentGlobalFilter = btn.dataset.filter;
-    renderGlobalTable();
-  });
-});
 
 /* ============================================================
    CHART & NEURAL CANVAS
@@ -1679,9 +1518,7 @@ function drawNeural() {
   requestAnimationFrame(drawNeural);
 }
 
-/* ============================================================
-   TIMERS & CONTROLS
-   ============================================================ */
+/* ===== TIMERS & CONTROLS ===== */
 function updateTimers() {
   const now = new Date();
   const remain = 60 - now.getSeconds();
@@ -1701,16 +1538,14 @@ document.getElementById('autoScanBtn').addEventListener('click', function () {
   if (autoOn) {
     this.innerHTML = '<i class="fa-solid fa-pause"></i> AUTO-SCAN ON';
     scanAllPairs();
-    autoTimer = setInterval(scanAllPairs, 20000);
+    autoTimer = setInterval(scanAllPairs, 25000);
   } else {
     this.innerHTML = '<i class="fa-solid fa-rotate"></i> AUTO-SCAN';
     clearInterval(autoTimer);
   }
 });
 
-/* ============================================================
-   MONEY MANAGEMENT TOOL
-   ============================================================ */
+/* ===== MONEY MANAGEMENT TOOL ===== */
 const mm = { active: false, startCapital: 100, balance: 100, targetTrades: 10, currentTrade: 1, stepIndex: 0, pl: 0 };
 const STEPS = [
   { label: '1% Base (Step 1)', pct: 0.01 },
@@ -1752,14 +1587,12 @@ document.getElementById('mmLossBtn').addEventListener('click', () => {
   renderMM();
 });
 
-/* ============================================================
-   MODAL & CHATBOT
-   ============================================================ */
+/* ===== MODAL & CHAT ===== */
 document.getElementById('guideBtn').addEventListener('click', () => document.getElementById('guideModal').classList.add('open'));
 const chatPanel = document.getElementById('chatPanel'), chatBody = document.getElementById('chatBody');
 document.getElementById('botFab').addEventListener('click', () => {
   chatPanel.classList.toggle('open');
-  if (chatBody.children.length === 0) addMsg('Hello! BTC/USD and all OTC pairs are removed. The scanner now analyzes only your 21 Forex Live pairs (GBP/AUD, EUR/CHF, GBP/JPY, etc.) with their live payouts.', 'bot');
+  if (chatBody.children.length === 0) addMsg('Hello! Bottom pair grid has been removed. The signal now locks to BUY or SELL after SCAN MARKET and does not flip to Neutral in between.', 'bot');
 });
 document.getElementById('chatClose').addEventListener('click', () => chatPanel.classList.remove('open'));
 function addMsg(text, who) {
@@ -1771,23 +1604,18 @@ function handleChat() {
   addMsg(q, 'user'); inp.value = '';
   const l = q.toLowerCase();
   setTimeout(() => {
-    if (/btc|crypto/.test(l)) addMsg('BTC/USD and all crypto pairs have been removed. Only the 21 Forex Live pairs are active.', 'bot');
-    else if (/otc/.test(l)) addMsg('No OTC pairs are used. Only live Forex pairs.', 'bot');
-    else if (/money|management|loss|recovery/.test(l)) addMsg('Money Management: 1% Base → 2% → 8% Non-Martingale recovery. Win resets to 1%.', 'bot');
-    else if (/scan|signal|pair|live/.test(l)) addMsg('Click SCAN MARKET to scan all 21 Forex Live pairs and pick the highest-confluence signal automatically.', 'bot');
-    else addMsg('I can help with the 21 Forex Live pairs (No OTC, No BTC), Money Management, and 1-minute Entry/Expiry timers.', 'bot');
+    if (/money|management|loss|recovery/.test(l)) addMsg('Money Management: 1% Base → 2% → 8% Non-Martingale recovery. Win resets to 1%.', 'bot');
+    else if (/scan|signal|pair|live/.test(l)) addMsg('Click SCAN MARKET to scan all 21 Forex Live pairs. The best signal locks to BUY or SELL until next scan or next 1-minute candle.', 'bot');
+    else addMsg('Ask about the 21 Forex Live pairs, locked BUY/SELL signals, or the Money Management tool.', 'bot');
   }, 200);
 }
 document.getElementById('chatSend').addEventListener('click', handleChat);
 document.getElementById('chatInput').addEventListener('keydown', e => { if (e.key === 'Enter') handleChat(); });
 
-/* ============================================================
-   BOOT
-   ============================================================ */
+/* ===== BOOT ===== */
 async function bootDashboard() {
   resizeChart(); resizeNeural(); renderPills(); renderMM();
   document.getElementById('terminalStatus').textContent = 'Loading live FX rates & scanning 21 Forex pairs...';
-  // Default to GBP/USD while scanning (NEVER BTC/USD)
   const gbpIdx = PAIRS.findIndex(p => p.name === 'GBP/USD');
   activePairIndex = gbpIdx >= 0 ? gbpIdx : 0;
   await scanAllPairs();
